@@ -1,0 +1,34 @@
+# CompSh – Custom Shell Environment with Pipe Support
+
+## Overview
+**CompSh** is a custom shell environment that supports scripting, command execution, and inter-process communication via pipes.  
+It includes sample `.csh` scripts, Java utilities for process handling, and detailed documentation.  
+Designed for experimenting with shell features, command chaining, and process management in a controlled environment.
+
+---
+
+## How to Build and Run
+
+The scripts `build.sh`, `run.sh`, and `compile.sh` are located inside the `src` folder.
+
+```bash
+./compile.sh
+./build.sh
+./run.sh CompShMain.java
+```
+
+> **Note:** To change the `.csh` file being executed, open `CompShMain.java` and update the file path.
+
+---
+
+## Project Structure
+- **src/** – Source code and build scripts
+- **examples/** – Sample `.csh` and `.ish` scripts
+- **java-test/** – Java test files for process and pipe handling
+- **doc/** – Documentation and reference files
+
+---
+
+## License
+All Rights Reserved – This project is made available on GitHub for portfolio and educational purposes only.  
+No permission is granted to use, copy, modify, or distribute this software without explicit written consent from the author.
